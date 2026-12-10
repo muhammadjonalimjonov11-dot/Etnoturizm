@@ -1,0 +1,2 @@
+# Etnoturizm
+etnoturizm haqida taqdimot
